@@ -22,11 +22,9 @@ const config: HardhatUserConfig = {
   namedAccounts: {
     deployer: 0,
   },
-  etherscan: {
-    apiKey: {
-      sepolia: vars.get("ETHERSCAN_API_KEY", ""),
-    },
-  },
+etherscan: {
+  apiKey: vars.get("ETHERSCAN_API_KEY"),
+},
   gasReporter: {
     currency: "USD",
     enabled: process.env.REPORT_GAS ? true : false,
